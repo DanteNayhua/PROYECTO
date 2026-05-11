@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultados - Danfast Basketball League</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Estilos específicos para la página de resultados */
+        .tabla-posiciones {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: #393232;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .tabla-posiciones th, .tabla-posiciones td {
+            padding: 15px;
+            text-align: center;
+            border-bottom: 1px solid #653a3a;
+        }
+        .tabla-posiciones th {
+            background-color: #1a1a1a;
+            color: white;
+        }
+        .marcador-card {
+            background: #393232;
+            border-left: 5px solid #e67e22;
+            padding: 15px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            border-radius: 5px;
+        }
+        .equipo-nombre { font-weight: bold; font-size: 1.2rem; }
+        .puntos { font-size: 1.5rem; color: #e67e22; font-weight: 900; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"> 
+            <img src="LOGO.png" width="80" height="70" alt="logo"> 
+            DANFAST LIGA
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="equipos.html">Equipos</a></li>
+            <li><a href="resultados.html" class="active">Resultados</a></li>
+            <li><a href="noticias.html">Noticias</a></li>
+            <li><a href="inscripciones.html">Inscripciones</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <h2 class="gallery-title">Últimos Resultados</h2>
+        
+        <div class="contenedor-resultados">
+            <div class="marcador-card">
+                <span class="equipo-nombre">Titanes del Norte</span>
+                <span class="puntos">88</span>
+                <span>VS</span>
+                <span class="puntos">82</span>
+                <span class="equipo-nombre">Raptors BC</span>
+            </div>
+
+            <div class="marcador-card">
+                <span class="equipo-nombre">Coyotes Salvajes</span>
+                <span class="puntos">95</span>
+                <span>VS</span>
+                <span class="puntos">91</span>
+                <span class="equipo-nombre">Rayos de Lima</span>
+            </div>
+
+            <div class="marcador-card">
+                <span class="equipo-nombre">Lobos Estelares</span>
+                <span class="puntos">74</span>
+                <span>VS</span>
+                <span class="puntos">80</span>
+                <span class="equipo-nombre">Águilas Doradas</span>
+            </div>
+        </div>
+
+        <hr>
+
+        <h2 class="gallery-title">Tabla de Posiciones - Conferencia Este</h2>
+        <table class="tabla-posiciones">
+            <thead>
+                <tr>
+                    <th>Posición</th>
+                    <th>Equipo</th>
+                    <th>PJ</th>
+                    <th>PG</th>
+                    <th>PP</th>
+                    <th>Puntos</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Titanes del Norte</td>
+                    <td>14</td>
+                    <td>12</td>
+                    <td>2</td>
+                    <td><b>26</b></td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Coyotes Salvajes</td>
+                    <td>14</td>
+                    <td>10</td>
+                    <td>4</td>
+                    <td><b>24</b></td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Raptors BC</td>
+                    <td>14</td>
+                    <td>9</td>
+                    <td>5</td>
+                    <td><b>23</b></td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Águilas Doradas</td>
+                    <td>14</td>
+                    <td>7</td>
+                    <td>7</td>
+                    <td><b>21</b></td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <footer class="footer-custom">
+        <div class="footer-container">
+            <div class="footer-column">
+                <div class="footer-logo">
+                    <img src="LOGO.png" alt="Logo" width="150px" height="150px">
+                    <span>DANFAST BC</span>
+                </div>
+                <p>Estadísticas oficiales actualizadas al finalizar cada jornada.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Enlaces</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="equipos.html">Equipos</a></li>
+                    <li><a href="resultados.html">Resultados</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contacto Liga</h3>
+                <p>📍 Av. Deportiva #456, Lima</p>
+                <p>✉️ stats@danfastleague.com</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Redes</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-link">FB</a>
+                    <a href="#" class="social-link">IG</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Danfast Basketball League.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

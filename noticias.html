@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticias - Danfast Basketball League</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Estilos específicos para el blog de noticias */
+        .featured-news {
+            display: flex;
+            background: #1a1a1a;
+            color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 40px;
+            align-items: center;
+        }
+        .featured-news img {
+            width: 50%;
+            height: 400px;
+            object-fit: cover;
+        }
+        .featured-content {
+            padding: 30px;
+            width: 50%;
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+        .news-card {
+            background: #3b3535;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+        .news-card:hover {
+            transform: translateY(-5px);
+        }
+        .news-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .news-card-body {
+            padding: 20px;
+        }
+        .date {
+            color: #e67e22;
+            font-size: 0.85rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .news-card h3 {
+            margin: 10px 0;
+            font-size: 1.2rem;
+        }
+        @media (max-width: 768px) {
+            .featured-news { flex-direction: column; }
+            .featured-news img, .featured-content { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"> 
+            <img src="LOGO.png" width="80" height="70" alt="logo"> 
+            DANFAST LIGA
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="equipos.html">Equipos</a></li>
+            <li><a href="resultados.html">Resultados</a></li>
+            <li><a href="noticias.html" class="active">Noticias</a></li>
+            <li><a href="inscripciones.html">Inscripciones</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <h2 class="gallery-title">Centro de Noticias</h2>
+        
+        <section class="featured-news">
+            <img src="pleyoff.png" alt="Final de Temporada">
+            <div class="featured-content">
+                <span class="date">11 de Mayo, 2026</span>
+                <h1>¡Comienzan los Playoffs de la Liga Danfast!</h1>
+                <p>La espera ha terminado. Los 8 mejores equipos se enfrentarán en una serie de eliminación directa para decidir quién levantará la copa este año en el Coliseo Dibós.</p>
+                <a href="#" class="btn-cta" style="display:inline-block; margin-top:15px; text-decoration:none;">Leer crónica completa</a>
+            </div>
+        </section>
+
+        <div class="news-grid">
+            
+            <article class="news-card">
+                <img src="academias.jpg" alt="Entrenamiento">
+                <div class="news-card-body">
+                    <span class="date">09 Mayo, 2026</span>
+                    <h3>Nuevas clínicas de tecnificación para jóvenes</h3>
+                    <p>La academia Danfast abre sus puertas para el programa de verano enfocado en tiro y defensa.</p>
+                    <a href="#" style="color:#e67e22; text-decoration:none; font-weight:bold;">Ver más →</a>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <img src="mvp_semana.png" alt="MVP">
+                <div class="news-card-body">
+                    <span class="date">07 Mayo, 2026</span>
+                    <h3>Entrevista exclusiva con el MVP de la temporada</h3>
+                    <p>Conversamos con Carlos Pérez sobre su increíble rendimiento y el futuro de los Coyotes Salvajes.</p>
+                    <a href="#" style="color:#e67e22; text-decoration:none; font-weight:bold;">Ver más →</a>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <img src="estadio_novedad.jpg" alt="Estadio">
+                <div class="news-card-body">
+                    <span class="date">05 Mayo, 2026</span>
+                    <h3>Mejoras en la Arena Danfast: Nueva iluminación LED</h3>
+                    <p>El estadio principal se renueva para ofrecer una experiencia visual de primer nivel a los aficionados.</p>
+                    <a href="#" style="color:#e67e22; text-decoration:none; font-weight:bold;">Ver más →</a>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <footer class="footer-custom">
+        <div class="footer-container">
+            <div class="footer-column">
+                <div class="footer-logo">
+                    <img src="LOGO.png" alt="Logo" width="150px" height="150px">
+                    <span>DANFAST BC</span>
+                </div>
+                <p>Tu fuente oficial de información sobre el basquetbol nacional e internacional.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Newsletter</h3>
+                <p>Suscríbete para recibir noticias en tu correo.</p>
+                <input type="email" placeholder="tu@email.com" style="padding:10px; width:80%; border-radius:5px; border:none; margin-bottom:10px;">
+                <button class="btn-cta" style="width:85%;">Suscribirme</button>
+            </div>
+
+            <div class="footer-column">
+                <h3>Redes Sociales</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-link">FB</a>
+                    <a href="#" class="social-link">IG</a>
+                    <a href="#" class="social-link">YT</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Danfast Basketball League - Prensa y Comunicación.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
